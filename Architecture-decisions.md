@@ -6,6 +6,8 @@ Thinking is similar to:
 [DuckDB](https://motherduck.com/blog/perf-is-not-enough/),
 [Ghostty](https://x.com/mitchellh/status/2074225453217505494?s=20)
 
+Many other decisions will also be driven by optimising for end user joy.
+
 # Read focused
 While some features like accepting arbitary SQL may be able to be used for updates / inserts, this app (at least in v1) is only focused on reading and displaying data in various (tabular, grouped, pivoted, charted, exported) forms.
 
