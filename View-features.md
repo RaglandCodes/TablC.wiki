@@ -4,6 +4,7 @@
 
 
 ## No code ways to
+- Join, union multiple data sources
 - Chart
 - Pivot
 - Basic sort, filter, etc
