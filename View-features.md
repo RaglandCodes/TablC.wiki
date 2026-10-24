@@ -1,12 +1,14 @@
-## UI
-# Notebook stye view
-# No code ways to
+# UI
+
+## Jupyter notebook stye view
+
+
+## No code ways to
 - Chart
 - Pivot
 - Basic sort, filter, etc
 
 
-## CLI
-- Raw table
-- Nice view table
-- Interactive
+# CLI
+- Raw text output
+- Nice interactive table view
