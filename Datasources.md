@@ -11,7 +11,8 @@ Sources that will be supported in v1
 ## Text
 - CSV
 - JSON
-- Excel
+
+Excel
 
 ## DB
 - SQLite
