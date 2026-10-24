@@ -2,7 +2,7 @@
 Very important, but only to enable better user experience. But don't sacrifice perf for better DX, increased feature set, or quicker releases.
 
 Thinking is similar to:
-[DuckDB](https://motherduck.com/blog/perf-is-not-enough/)
+[DuckDB](https://motherduck.com/blog/perf-is-not-enough/),
 [Ghostty](https://x.com/mitchellh/status/2074225453217505494?s=20)
 
 # Read focused
