@@ -1,4 +1,4 @@
-I like databases, but want to build something short of working on DB engine itself.
+I like databases, but want to build something short of working on a DB engine itself.
 
 I like data works like analysis, transformation, movement etc.
 
