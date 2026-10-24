@@ -17,12 +17,12 @@ At least in v1, meant for run in a single user's machine from the data sources t
 # Internal
 
 ## Streaming everything
-Should be able to peek at files that won't fit in memory
+Should be able to peek at files that won't fit in memory.
 
 ## Good abstractions
-Onboarding each new data source should take lower and lower time.
+Onboarding each new data source should take lesser and lesser time.
 
 ## Security
 YOLO. Let someone find vulns and report.
 
-But seriously, intend is to restrict scope such that this won't be a massive issue.
+But seriously, intend to restrict scope such that this won't be a massive issue.
