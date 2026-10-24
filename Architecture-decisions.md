@@ -20,3 +20,5 @@ Should be able to peek at files that won't fit in memory
 ## Good abstractions
 Onboarding each new data source should take lower and lower time.
 
+## Security
+YOLO. Let someone find vulns and report.
