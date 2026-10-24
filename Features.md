@@ -1,3 +1,5 @@
+Planned for v1 
+
 # UI
 
 ## Jupyter notebook stye view
@@ -8,7 +10,7 @@
 - Chart
 - Pivot
 - Basic sort, filter, etc
-
+- SQL (Ask questions in English, and get LLM to compile to SQL)
 
 # CLI
 - Raw text output
