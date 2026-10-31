@@ -15,3 +15,6 @@
 - QStudio
 - DBeaver
 - TablePlus
+
+## Beyond table view
+- [Prequel](https://www.prequel.co/)
